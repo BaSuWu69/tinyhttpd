@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tinyhttpd</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;background:#0f1115;color:#e9edf3}code{background:#1b1f27;padding:2px 6px;border-radius:4px}a{color:#7cc4ff}pre{background:#1b1f27;padding:12px;border-radius:8px;overflow:auto}</style></head>
+<body>
+<h1>It works: tinyhttpd</h1>
+<p>This page is served by a multithreaded HTTP/1.1 server written from scratch in C.</p>
+<p>Try the API: <a href="/api/health">/api/health</a> · <a href="/api/time">/api/time</a></p>
+<pre id="out">loading /api/health…</pre>
+<script>fetch('/api/health').then(r=>r.json()).then(j=>document.getElementById('out').textContent=JSON.stringify(j,null,2))</script>
+</body></html>
